@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COMPULSION</title>
+<link rel="stylesheet" href="https://use.typekit.net/jha2xbt.css">
+<link rel="stylesheet" href="css/style.css?v=17">
+</head>
+<body>
+<div id="frame">
+  <div id="stage-rect">
+    <canvas id="stage"></canvas>
+
+    <div id="fx-layer">
+      <div id="darkness"></div>
+      <div id="particles"></div>
+      <div id="vignette"></div>
+      <div id="flash"></div>
+      <div id="eyelid-top"></div>
+      <div id="eyelid-bottom"></div>
+      <div id="scanlines"></div>
+    </div>
+
+    <div id="hud">
+      <div id="hearts"></div>
+      <div id="day-clock">
+        <div id="day-label"></div>
+        <div id="clock-label"></div>
+      </div>
+      <button id="checklist-btn" class="hidden">CHECKLIST</button>
+    </div>
+
+    <div id="actions"></div>
+    <div id="nav-left" class="nav-arrow hidden">&#9664;</div>
+    <div id="nav-right" class="nav-arrow hidden">&#9654;</div>
+
+    <div id="dialogue" class="hidden">
+      <div id="speaker"></div>
+      <div id="text"></div>
+      <div id="advance-hint">&#9660;</div>
+    </div>
+
+    <div id="checklist-panel" class="hidden">
+      <div id="checklist-title">DAILY CHECKLIST</div>
+      <div id="checklist-rows"></div>
+      <div id="checklist-hint">Do not mess them up.</div>
+    </div>
+
+    <div id="switch-hotspot" class="hidden"></div>
+    <div id="plant-hotspot" class="hidden"></div>
+    <div id="bed-hotspot" class="hidden"></div>
+    <div id="switch-view" class="hidden">
+      <img id="switch-img" alt="light switch">
+      <img id="switch-hands" class="hidden" alt="">
+      <div id="switch-buttons">
+        <button id="switch-flick-btn" class="action-btn">FLICK ON</button>
+        <button id="switch-back-btn" class="action-btn small dim">BACK</button>
+      </div>
+    </div>
+    <div id="plant-view" class="hidden">
+      <img id="plant-img" alt="alien plant">
+      <img id="plant-hands" class="hidden" alt="">
+      <div id="plant-buttons">
+        <button id="plant-water-btn" class="action-btn">WATER</button>
+        <button id="plant-back-btn" class="action-btn small dim">BACK</button>
+      </div>
+    </div>
+
+    <div id="screens">
+      <div id="title-screen" class="screen">
+        <div id="title-art"></div>
+        <div id="title-heading"></div>
+        <button id="begin-btn" class="img-btn" aria-label="Begin"><img src="assets/ui/begin.png" alt="Begin"></button>
+      </div>
+      <div id="name-screen" class="screen hidden">
+        <div id="name-prompt">what is your name?</div>
+        <input id="name-input" maxlength="16" autocomplete="off" spellcheck="false" placeholder="your name">
+        <button id="name-btn" class="big-btn">confirm</button>
+      </div>
+      <div id="card-screen" class="screen hidden">
+        <div id="card-text"></div>
+      </div>
+      <div id="gameover-screen" class="screen hidden">
+        <div id="gameover-heading">SOMETHING BAD HAPPENED.</div>
+        <div id="gameover-sub">The ship is quiet now.</div>
+        <button id="retry-btn" class="img-btn" aria-label="Try again"><img src="assets/ui/try_again.png" alt="Try again"></button>
+        <button id="gameover-day5-btn" class="img-btn" aria-label="Return to Day 5"><img src="assets/ui/return_to_day_5.png" alt="Return to Day 5"></button>
+        <button id="gameover-title-btn" class="img-btn dim" aria-label="Title"><img src="assets/ui/title.png" alt="Title"></button>
+      </div>
+      <div id="victory-screen" class="screen hidden">
+        <div id="victory-heading">Then, you&rsquo;re free.</div>
+        <div id="victory-art"></div>
+
+        <button id="victory-again-btn" class="img-btn" aria-label="Play again"><img src="assets/ui/play_again.png" alt="Play again"></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/lib/three.min.js"></script>
+<script src="js/placeholders.js?v=4"></script>
+<script src="js/assets.js?v=4"></script>
+<script src="js/script.js?v=4"></script>
+<script src="js/engine.js?v=4"></script>
+<script src="js/ui.js?v=4"></script>
+<script src="js/game.js?v=4"></script>
+</body>
+</html>
