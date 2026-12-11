@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COMPULSION — Documentation &amp; Process</title>
+<meta name="description" content="COMPULSION is a hand-drawn, browser-based psychological horror game about living with OCD. Read the story, the systems, and the process behind it.">
+<link rel="icon" href="../assets/ui/cursor.png">
+<link rel="stylesheet" href="https://use.typekit.net/jha2xbt.css">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+<div class="grain"></div>
+
+<nav id="top">
+  <a class="brand" href="#top">COMPUL<em>SION</em></a>
+  <ul>
+    <li><a href="#idea">Idea</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#story">Story</a></li>
+    <li><a href="#systems">Systems</a></li>
+    <li><a href="#technical">Technical</a></li>
+    <li><a href="#art">Art</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <div class="kicker">Documentation &amp; Process — Technology A · Project 4</div>
+    <h1 class="title">COMPULSION</h1>
+    <p class="hero-sub">A hand-drawn psychological horror game about doing things until they feel right — and what happens when they don&rsquo;t.</p>
+    <div class="hero-cta">
+      <a class="btn primary" href="../">Play the game</a>
+      <a class="btn" href="https://github.com/alafaso/compulsion">View on GitHub</a>
+    </div>
+  </div>
+  <div class="scroll-hint">scroll — 2346</div>
+</header>
+
+<main>
+
+<section id="overview">
+  <div class="sec-head"><span class="sec-num">00</span><h2>Overview</h2></div>
+  <p class="lede">COMPULSION is a first-person, browser-based horror game rendered in grayscale. You wake alone on a research spaceship in the year 2346, three years after entering cryosleep. You have a daily checklist. The tasks must be done exactly right. If they aren&rsquo;t, something on the ship notices.</p>
+  <div class="facts">
+    <div class="fact"><b>2346</b><span>Setting</span></div>
+    <div class="fact"><b>5 + 1</b><span>Days, then The Bully</span></div>
+    <div class="fact"><b>3</b><span>Hearts</span></div>
+    <div class="fact"><b>5</b><span>Daily tasks</span></div>
+    <div class="fact"><b>85</b><span>Hand-drawn assets</span></div>
+    <div class="fact"><b>0</b><span>Build steps</span></div>
+  </div>
+</section>
+
+<section id="idea">
+  <div class="sec-head"><span class="sec-num">01</span><h2>The Idea</h2></div>
+  <div class="two-col">
+    <div>
+      <p class="lede">The original pitch was one page. Wake up on a ship. Have tasks. Do them right, or bad things happen. At the end of the week, fight a large version of yourself that looks a little bit different.</p>
+      <div class="quote-block">&ldquo;This game is a representation of what having OCD is like.&rdquo;<small>Game idea — original concept document</small></div>
+      <p class="dim">The daily rituals are the disorder made literal: water the alien plants five times a day, brush your teeth eight (or until it feels right), turn the lights off four times, blink twelve times in a row, review your actions. Each task is countable, repeatable, and never quite finished. The &ldquo;bad things&rdquo; are face-hugger- and baby xenomorph-type creatures that attack when a step is missed — the intrusive consequences the mind invents for an imperfect ritual.</p>
+      <p class="dim">The idea document originally placed the cryo nap at three months; the final script sharpened it to three years — entry October 1st, 2343, exit October 1st, 2346 — so the player wakes into a life that quietly went on without them.</p>
+    </div>
+    <div>
+      <figure class="g-item"><img src="../assets/rooms/cryo_room.png" alt="The cryo room where the player wakes" loading="lazy"><figcaption>Cryo chamber — the opening room</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="audience">
+  <div class="sec-head"><span class="sec-num">02</span><h2>Audience &amp; Values</h2></div>
+  <p class="lede">COMPULSION is made for the OCD community — a community the artist has worked with across previous assignments, and didn&rsquo;t want to stray from.</p>
+  <div class="quote-block">&ldquo;No matter how far away and fictionalized I make it, the concept is still there.&rdquo;<small>Project outline — audience &amp; values</small></div>
+  <p class="dim" style="max-width:780px">The value driving the piece: <em>we are not alone</em>. The ship is isolation given architecture — one person, a checklist, and the things that wait in the vents. The horror isn&rsquo;t that the tasks exist; it&rsquo;s that doing them never makes the feeling stop. The ending offers the only honest resolution the theme allows: the thing forcing the count is beaten not by completing it perfectly, but by refusing it. The immersion space was considered as a venue for the piece.</p>
+</section>
+
+<section id="process">
+  <div class="sec-head"><span class="sec-num">03</span><h2>The Process</h2></div>
+  <div class="two-col">
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-tag">Phase 1 — Ideation</span><h3>Concept from lived experience</h3><p>The game began as a one-page pitch: a spaceship, a checklist, and the cost of doing things &ldquo;right.&rdquo; Roots in prior coursework engaging the OCD community — the subject and the audience are the same place.</p></div>
+      <div class="tl-item"><span class="tl-tag">Phase 2 — Planning</span><h3>Designing alongside opencode</h3><p>opencode was used to scope the build — outlining the asset list, tooling, and structure — while concept, plot, and design stayed with the artist. The asset list (40 original files across player, aliens, boss, rooms, props, UI) was generated before any drawing began.</p></div>
+      <div class="tl-item"><span class="tl-tag">Phase 3 — Scripting</span><h3>From pitch to playable script</h3><p>The one-page idea became <em>game script (V1)</em>, then a day-by-day escalation document for Days 2–5: distant sounds, sightings, and finally The Bully. The script uses cinematic conventions — italics for action, quotes for spoken dialogue, single quotes for thought.</p></div>
+      <div class="tl-item"><span class="tl-tag">Phase 4 — Hand-drawn art</span><h3>Pencil first, then scanner</h3><p>Every asset was drawn by hand on physical materials, then scanned in. No asset in the game is generated or stock — the wobbly line work is load-bearing for the horror.</p></div>
+      <div class="tl-item"><span class="tl-tag">Phase 5 — Build</span><h3>opencode + VS Code + Three.js</h3><p>A deliberate division of labor: opencode built the game itself — engine, state, UI, fallbacks — while the artist directed concept, plot, and design. Vanilla HTML/JS with Three.js as the only dependency; no framework, no bundler.</p></div>
+      <div class="tl-item"><span class="tl-tag">Phase 6 — Testing &amp; deploy</span><h3>Debug harnesses, then the web</h3><p>Dedicated preview pages (title, boss fight, game over, victory) and a debug flow inspector were used to tune scenes in isolation. The finished game shipped to GitHub Pages as a fully static site.</p></div>
+    </div>
+    <div>
+      <figure class="g-item"><img src="../assets/props/alien_plant_wilting.png" alt="Hand-drawn wilting alien plant" loading="lazy"><figcaption>alien_plant_wilting — pencil, scanned</figcaption></figure>
+      <div style="height:14px"></div>
+      <figure class="g-item"><img src="../assets/player/hands_watering.png" alt="First-person hands holding the watering can" loading="lazy"><figcaption>hands_watering — first-person POV</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="sec-head"><span class="sec-num">04</span><h2>Story &amp; Script</h2></div>
+  <p class="lede">You wake at 3:35 AM in a cryo pod. The screen reads your name, entry October 1st 2343, exit October 1st 2346 — three years gone. You stayed behind to find a planet that can hold human life. It can wait. The checklist can&rsquo;t.</p>
+  <div class="day-grid">
+    <div class="day-card"><div class="day-num">01</div><h3>Wake</h3><p>Cryosleep, a name on a screen, and the first instruction: <em>&ldquo;Do not mess them up, or something bad might happen.&rdquo;</em></p></div>
+    <div class="day-card"><div class="day-num">02</div><h3>A Sound</h3><p>A loud, dense thud rings through the ship. You ask what it was. <em>&ldquo;Probably nothing.&rdquo;</em></p></div>
+    <div class="day-card"><div class="day-num">03</div><h3>A Sighting</h3><p>Mess up a task and something small and wrong appears. <em>&ldquo;That was new… Ugly little fella.&rdquo;</em></p></div>
+    <div class="day-card"><div class="day-num">04</div><h3>Louder</h3><p>Another sound — louder, heavier. <em>&ldquo;What else is on this ship with me?&rdquo;</em></p></div>
+    <div class="day-card boss-day"><div class="day-num">05</div><h3>The Bully</h3><p>You wake in the corridor and cannot leave. The loudest bang yet. A large version of you — wrong eyes, wrong hands, <em>the count is wrong</em> — is waiting.</p></div>
+    <div class="day-card boss-day"><div class="day-num">05+</div><h3>Then, you&rsquo;re free</h3><p>It attacks in patterns you know by heart. When it falls, it comes apart quietly, &ldquo;like a checklist with nothing left on it.&rdquo;</p></div>
+  </div>
+
+  <div class="bully-wall"><b>???</b> — <span id="bully-text">I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully. I am The Bully.</span></div>
+  <p class="dim" style="margin-top:12px;font-size:13px">As scripted: spoken &ldquo;so many times that it appears to flow off of the page, almost as if the engine cannot take that much dialogue.&rdquo; The ship has a single, enormous name for what is wrong with you.</p>
+</section>
+
+<section id="systems">
+  <div class="sec-head"><span class="sec-num">05</span><h2>Systems &amp; Rules</h2></div>
+  <table class="task-table">
+    <thead><tr><th>Task</th><th>Room</th><th>Quota</th><th>If missed</th></tr></thead>
+    <tbody>
+      <tr><td>Water the alien plants</td><td>Greenhouse</td><td><span class="pill">×5</span></td><td>A creature notices. Hearts are lost.</td></tr>
+      <tr><td>Brush your teeth</td><td>Bathroom</td><td><span class="pill">×8</span> (×10 on Day 5)</td><td>A creature notices. Hearts are lost.</td></tr>
+      <tr><td>Turn off the lights</td><td>Bathroom</td><td><span class="pill">×4</span></td><td>A creature notices. Hearts are lost.</td></tr>
+      <tr><td>Blink twelve times in a row</td><td>Quarters</td><td><span class="pill">×12 streak</span></td><td>Streak breaks — start from one.</td></tr>
+      <tr><td>Review your actions</td><td>Quarters</td><td><span class="pill">×1</span></td><td>Unfinished business follows you to bed.</td></tr>
+    </tbody>
+  </table>
+  <p class="dim" style="margin-top:18px;max-width:820px">Overdoing it is also punished — a fifth flick, a sixth watering, an extra brushing all carry the same sting. Leaving tasks undone and climbing into bed triggers an attack for each miss. Payloads escalate with the days: baby xenos early on, huggers from Day 3, and on Day 5 the checklist ends entirely. Three hearts. A day clock. A checklist that is never, ever finished.</p>
+</section>
+
+<section id="technical">
+  <div class="sec-head"><span class="sec-num">06</span><h2>Under the Hood</h2></div>
+  <div class="stack-grid">
+    <div class="stack-item"><h3>Three.js, orthographic</h3><p>2D planes with transparent PNG textures on an orthographic camera — a 1280×720 stage scaled to any window with one CSS transform. The whole game is a flat, breathing diorama.</p></div>
+    <div class="stack-item"><h3>A tiny tween engine</h3><p>engine.js ships its own easing/tween core — fades, slides, pulses, camera drift and screen shake — no animation library.</p></div>
+    <div class="stack-item"><h3>Four draw layers</h3><p>bg → props → actors → hands. First-person hands render above everything, with breathing sway, so the player always sees their own.</p></div>
+    <div class="stack-item"><h3>Zero build step</h3><p>Plain script tags, no bundler, no framework. The only vendored dependency is three.min.js. Open index.html and it runs.</p></div>
+    <div class="stack-item"><h3>Graceful degradation</h3><p>If WebGL is unavailable, the engine drops to a CSS-background fallback; if any image is missing, placeholders.js synthesizes seeded procedural stand-ins so nothing ever renders blank.</p></div>
+    <div class="stack-item"><h3>Hardcover type</h3><p>Set in hardcover-vf (Adobe Fonts) — a heavy, physical serif that keeps the pencil drawings feeling printed rather than digital.</p></div>
+  </div>
+  <div style="height:26px"></div>
+  <div class="file-tree">compulsion/<br>
+├── index.html <span class="c">— stage, HUD, screens</span><br>
+├── css/style.css <span class="c">— grayscale frame, fx layers</span><br>
+├── js/engine.js <span class="c">— tweens, layers, sprites, shake</span><br>
+├── js/game.js <span class="c">— state machine: days, tasks, attacks, boss</span><br>
+├── js/ui.js <span class="c">— HUD, dialogue, checklist, hearts</span><br>
+├── js/script.js <span class="c">— the full written script as data</span><br>
+├── js/assets.js <span class="c">— loader + manifest</span><br>
+├── js/placeholders.js <span class="c">— seeded procedural fallback art</span><br>
+└── assets/ <span class="c">— <span class="hl">85 hand-drawn files</span>, scanned</span></div>
+</section>
+
+<section id="art">
+  <div class="sec-head"><span class="sec-num">07</span><h2>The Art</h2></div>
+  <p class="lede">Every sprite and room was drawn by hand with pencil, then scanned and keyed out. The 40 originals in <em>assets/_originals</em> are the raw scans; the rest are cleaned and ready for the stage.</p>
+  <div class="gallery">
+    <figure class="g-item"><img src="../assets/ui/title.png" alt="COMPULSION title artwork" loading="lazy"><figcaption>Title artwork</figcaption></figure>
+    <figure class="g-item"><img src="../assets/rooms/greenhouse.png" alt="Greenhouse room with alien plants" loading="lazy"><figcaption>Greenhouse — the watering task</figcaption></figure>
+    <figure class="g-item"><img src="../assets/rooms/bathroom.png" alt="Bathroom with sink and mirror" loading="lazy"><figcaption>Bathroom — brushing &amp; lights</figcaption></figure>
+    <figure class="g-item"><img src="../assets/rooms/quarters.png" alt="Player quarters with bed" loading="lazy"><figcaption>Quarters — blinks &amp; bed</figcaption></figure>
+    <figure class="g-item"><img src="../assets/rooms/corridor.png" alt="The corridor where The Bully waits" loading="lazy"><figcaption>Corridor — day five</figcaption></figure>
+    <figure class="g-item"><img src="../assets/boss/boss_idle.png" alt="The Bully boss, large and wrong" loading="lazy"><figcaption>The Bully — boss_idle</figcaption></figure>
+    <figure class="g-item"><img src="../assets/boss/boss_defeated.png" alt="The Bully defeated" loading="lazy"><figcaption>boss_defeated</figcaption></figure>
+    <figure class="g-item"><img src="../assets/aliens/baby_xeno_attack.png" alt="Baby xeno attacking" loading="lazy"><figcaption>Baby xeno — attack</figcaption></figure>
+    <figure class="g-item"><img src="../assets/props/alien_plant_healthy.png" alt="Healthy alien plant" loading="lazy"><figcaption>Alien plant — healthy</figcaption></figure>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div>
+    <div class="foot-brand">Compulsion</div>
+    <p style="margin-top:10px;max-width:340px">Hand-drawn horror about the rituals we can&rsquo;t put down. Made for the OCD community, with it, and from it.</p>
+  </div>
+  <div>
+    <p><strong style="color:var(--ink);font-weight:400">Links</strong></p>
+    <p style="margin-top:10px"><a href="../">Play the game</a><br><a href="https://github.com/alafaso/compulsion">Source on GitHub</a></p>
+  </div>
+  <div>
+    <p><strong style="color:var(--ink);font-weight:400">Tools</strong></p>
+    <p style="margin-top:10px">opencode · VS Code · Three.js<br>Adobe Fonts — hardcover-vf<br>Pencil, scanner, nerve</p>
+  </div>
+</footer>
+
+<script>
+  const wall = document.getElementById('bully-text');
+  const phrase = 'I am The Bully. ';
+  let out = '';
+  for (let i = 0; i < 220; i++) out += phrase;
+  wall.textContent = out;
+</script>
+</body>
+</html>
